@@ -1,0 +1,15 @@
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/bin/Debug/net10.0/SpanningTrees
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/bin/Debug/net10.0/SpanningTrees.deps.json
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/bin/Debug/net10.0/SpanningTrees.runtimeconfig.json
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/bin/Debug/net10.0/SpanningTrees.dll
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/bin/Debug/net10.0/SpanningTrees.pdb
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.AssemblyInfoInputs.cache
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.AssemblyInfo.cs
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.csproj.CoreCompileInputs.cache
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.sourcelink.json
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.dll
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/refint/SpanningTrees.dll
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.pdb
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/SpanningTrees.genruntimeconfig.cache
+/Users/adianlarsen/Desktop/Data Structures/SpanningTrees/obj/Debug/net10.0/ref/SpanningTrees.dll
